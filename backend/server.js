@@ -18,7 +18,7 @@ app.use(express.urlencoded({ extended: false }));
 
 // Enable CORS
 app.use(cors({
-  origin: ['http://localhost:3000'], // React frontend URL
+  origin: ['https://flipr-1-tser.onrender.com/'], // React frontend URL
   methods: ['GET', 'POST', 'PATCH', 'DELETE'],
   credentials: true
 }));
