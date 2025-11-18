@@ -18,7 +18,7 @@ app.use(express.urlencoded({ extended: false }));
 
 // Enable CORS
 app.use(cors({
-  origin: "https://flipr-1-tser.onrender.com/",   // ya frontend URL
+  origin: "https://flipr-1-tser.onrender.com",   // ya frontend URL
   methods: "GET,POST,PUT,PATCH,DELETE"
 }));
 
