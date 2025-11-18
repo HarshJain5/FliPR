@@ -17,11 +17,12 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 
 // Enable CORS
+const cors = require("cors");
 app.use(cors({
-  origin: ['https://flipr-1-tser.onrender.com/'], // React frontend URL
-  methods: ['GET', 'POST', 'PATCH', 'DELETE'],
-  credentials: true
+  origin: "https://flipr-1-tser.onrender.com/",   // ya frontend URL
+  methods: "GET,POST,PUT,PATCH,DELETE"
 }));
+
 
 app.use('/download', express.static(path.join(__dirname, 'public/download')));
 
