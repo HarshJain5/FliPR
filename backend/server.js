@@ -17,7 +17,6 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 
 // Enable CORS
-const cors = require("cors");
 app.use(cors({
   origin: "https://flipr-1-tser.onrender.com/",   // ya frontend URL
   methods: "GET,POST,PUT,PATCH,DELETE"
