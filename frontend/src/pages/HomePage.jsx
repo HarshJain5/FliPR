@@ -111,6 +111,7 @@ setNewsletterEmail(""); // input clear karne ke liye
               </div>
               <h4>{p.name}</h4>
               <p>{p.desc}</p>
+              <button class="btn btn-success">Read More</button>
             </div>
           ))}
         </div>
